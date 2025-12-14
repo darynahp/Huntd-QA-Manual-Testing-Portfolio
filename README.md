@@ -33,11 +33,11 @@ The repository is organized into the following sections:
 | [**Test_Plan.md**](Test_Plan.md) | Comprehensive strategy, scope, environment, and defect management workflow. |
 | [**RTM.md**](RTM.md) | Requirements Traceability Matrix mapping features to test coverage. |
 | [**Permission_Testing_Table.md**](Permission_Testing_Table.md) | Matrix defining access control (RBAC) user roles (Guest, Candidate, Recruiter). |
-| `Huntd_Test_Cases_Web.xml` | Exported TestRail test cases for the Web application. |
-| `Huntd_Test_Cases_Mobile.xml` | Exported TestRail test cases for the Mobile application. |
-| `Jira_Bugs/` | Directory containing documented defects and bug reports. |
-| `TestRail_TestRuns_Web/` | Logs and reports from manual test execution on Web. |
-| `TestRail_TestRuns_Mobile/` | Logs and reports from manual test execution on Mobile. |
+| [Huntd_Test_Cases_Web.xml](https://github.com/darynahp/Huntd-QA-Manual-Testing-Portfolio/blob/main/Huntd_Test_Cases_Web.xml) | Exported TestRail test cases for the Web application. |
+| [Huntd_Test_Cases_Mobile.xml](https://github.com/darynahp/Huntd-QA-Manual-Testing-Portfolio/blob/main/Huntd_Test_Cases_Mobile.xml) | Exported TestRail test cases for the Mobile application. |
+| [Jira_Bugs](https://github.com/darynahp/Huntd-QA-Manual-Testing-Portfolio/tree/main/Jira_Bugs) | Directory containing documented defects and bug reports. |
+| [TestRail_TestRuns_Web](https://github.com/darynahp/Huntd-QA-Manual-Testing-Portfolio/tree/main/TestRail_TestRuns_Web) | Logs and reports from manual test execution on Web. |
+| [TestRail_TestRuns_Mobile](https://github.com/darynahp/Huntd-QA-Manual-Testing-Portfolio/tree/main/TestRail_TestRuns_Mobile) | Logs and reports from manual test execution on Mobile. |
 
 ## 🛠 Tools & Technologies Used
 *   **Test Management**: TestRail
