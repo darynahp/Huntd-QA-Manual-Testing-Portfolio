@@ -1,0 +1,932 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R38</id>
+	<name>Logged In User (Recruiter) -  Profile Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-07T20:06:34Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>64</percent>
+			<count>9</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>0</percent>
+			<count>0</count>
+		</retest>
+											<failed>
+			<percent>36</percent>
+			<count>5</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Forgot password link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign In with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create an Account]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (As a Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Chats</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Chat card</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Search Icon</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Message Thread</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Type field</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Preview Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Body</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T477</id>
+				<title>Opening the profile switcher should display both profile types.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C413</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:08:31Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																																		<test>
+				<id>T478</id>
+				<title>Choosing “Candidate Profile” should load the Candidate view.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C414</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:30:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:07:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																																		<test>
+				<id>T479</id>
+				<title>Choosing “Recruiter Profile” should load the Recruiter view.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C415</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:30:13Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:07:48Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>Candidate + Recruiter Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Profile</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T481</id>
+				<title>The preview page should show all main profile details for a Candidate: Full name, Status of the profile, Email, Desired position, Technologies, Desired base salary, Job experience, City, Achievements, Expectations from / Key results sections.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C417</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:10Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T482</id>
+				<title>Clicking [Deactivate profile] changes the account status to inactive and replaces the button with [Activate profile].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C418</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:16:29Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T483</id>
+				<title>Sending a message while the profile is inactive displays a modal “Activate your profile”.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C419</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:08:53Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T484</id>
+				<title>Clicking [Edit] opens Role, Expectations, and Experience forms in edit mode.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C420</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:16:35Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T485</id>
+				<title>Entering valid data and clicking [Save and continue] saves the updated information and displays a confirmation toast “Saved”.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C421</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:12:52Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T491</id>
+				<title>The preview page should show all main profile details for a Recruiter: Full name, Status of the profile, Email, Role, Company sections</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C428</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:15Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Contacts</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T486</id>
+				<title>Opening the Contacts page displays First Name, Last Name, and LinkedIn, Behance, Github URL fields.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C422</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T487</id>
+				<title>Updating information and clicking [Save and preview profile] applies changes and returns to the preview.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C423</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:24Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Preferences</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T488</id>
+				<title>Opening Preferences displays “Notifications” and “Privacy Policy” tabs.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C424</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:32Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T489</id>
+				<title>Toggling notification settings updates the user preference.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C425</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:16:48Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Sign out]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T490</id>
+				<title>Clicking [Sign Out] logs the user out and redirects to the Sign-In page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C427</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T20:17:29Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T20:06:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (as a Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Sign Up finish)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired position</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Experience</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Specialization</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core technical skills</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Monthly Salary</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Work experience</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English level</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Remote/Office</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role</name>
+		<description></description>
+									</section>
+	<section>
+		<name>My Company</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Mobile / Device Behavior</name>
+		<description></description>
+									</section>
+</sections>
+</run>

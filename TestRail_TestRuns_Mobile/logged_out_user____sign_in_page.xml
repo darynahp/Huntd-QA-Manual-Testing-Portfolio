@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R35</id>
+	<name>Logged Out User -  Sign In Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-07T19:02:20Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>100</percent>
+			<count>12</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>0</percent>
+			<count>0</count>
+		</retest>
+											<failed>
+			<percent>0</percent>
+			<count>0</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T456</id>
+				<title>The page contains Email and Password fields, &apos;Forgot Password&apos; link, Sign Up link, [Log in with Google], [Log in with Apple] and a [Sign In].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C411</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:16Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T446</id>
+				<title>When the Email field is empty and [Sign In] is tapped, the error message “Email is required.” is displayed.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C385</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:19Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T448</id>
+				<title>Entering invalid email and/or password credentials and tapping [Sign In] displays the error message “Invalid email or password.” and the user remains on the Sign In page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C387</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:23Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T447</id>
+				<title>When the Password field is empty and [Sign In] is tapped, the error message “Password is required.” is displayed.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C386</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:26Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T455</id>
+				<title>Input in the [Password] field is masked correctly and does not reveal characters while typing.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C394</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:29Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T445</id>
+				<title>Entering valid email and password credentials and tapping [Sign In] successfully signs in the user and navigates to the My Chats page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C384</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:33Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Forgot password link</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T449</id>
+				<title>Tapping [Send code] in the Forgot Password modal with an empty Email field displays the error message “Email is required.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C388</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:36Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T450</id>
+				<title>Tapping [Forgot Password], entering a registered valid email, and tapping [Send code] sends a reset code and displays a confirmation message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C389</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:39Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T451</id>
+				<title>Tapping the [Sign In] button in the Forgot Password modal navigates the user back to the Sign In page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C390</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:42Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Sign Up link</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T454</id>
+				<title>The “Do not have an account? Sign Up” link navigates the user to the Sign Up page correctly.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C393</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:45Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Sign In with socials</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T452</id>
+				<title>Tapping [Sign In with Apple] with a valid Apple ID completes authentication successfully and redirects the user to the My Chats page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C391</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:48Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T453</id>
+				<title>Tapping [Sign In with Google] with a valid Google account completes authentication successfully and redirects the user to the Home page.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C392</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:07:50Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:02:20Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create an Account]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (As a Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Chats</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Chat card</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Search Icon</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Message Thread</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Type field</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Preview Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Body</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate + Recruiter Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Profile</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Contacts</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Preferences</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign out]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (as a Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Sign Up finish)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired position</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Experience</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Specialization</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core technical skills</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Monthly Salary</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Work experience</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English level</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Remote/Office</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role</name>
+		<description></description>
+									</section>
+	<section>
+		<name>My Company</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Mobile / Device Behavior</name>
+		<description></description>
+									</section>
+</sections>
+</run>

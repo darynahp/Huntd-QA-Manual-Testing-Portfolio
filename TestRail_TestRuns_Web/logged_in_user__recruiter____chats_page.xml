@@ -1,0 +1,2290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R23</id>
+	<name>Logged In User (Recruiter) - Chats Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-06T15:49:04Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>93</percent>
+			<count>28</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>0</percent>
+			<count>0</count>
+		</retest>
+											<failed>
+			<percent>7</percent>
+			<count>2</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Home Page (For Companies)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Hero Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire engineers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>About – CEO Statement</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Our Benefits Section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Statistics Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire top Engineers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Showcases section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Why Users Trust Us</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire now]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Footer</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Page Links and Copyright</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Social Media</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Vacancies links</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Top 100 web3 companies&apos; section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Companies Links</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[View top 100]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Home Page (For Engineers)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Hero Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Registration Block</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Social Login Section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Get offers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>How It Works</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Offers Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Join Us Block</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Cards with Job Offers</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Join us&apos; section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Discover]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Testimonials</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Testimonial Cards</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Navigation</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Top 100 web3 companies&apos; section</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Filters Block (hidden)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Free Sign Up]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Job Post Block</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Post a job]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Add job manually link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Import jobs from ATS link</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>[Top companies]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Filters</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Jobs List</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Description</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[View more]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Job details&apos; accordion</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Newsletter Signup</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Role Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Your Experience Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Range</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Receive jobs]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign in]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Forgot Password&apos; Link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign In with Socials</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Don’t have an account? Sign Up&apos; link</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create account]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up with Socials</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Already have an account? Sign in&apos; link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Choose Your Role&apos; page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>As a Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Role Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Position Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Desired Roles Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core Technical Skills Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Expectations Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Salary Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Desired Salary Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Experience Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English Level Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Your Location Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Employment Options Checks</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Office Locations Input</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Experience Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Upload from LinkedIn]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Add manually]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Role Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Company Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Start Date (Month, Year)</name>
+		<description></description>
+									</section>
+	<section>
+		<name>End Date Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Achievements Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Cancel]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Experience Summary View</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Reload]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Add]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Card List</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Fetch]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Bio Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Achievements / Key Results Input</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Example Accordion</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Expectations from Work (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Contact Information Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Avatar Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Avatar Upload</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Wallet Address to receive free NFT Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>First Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Last Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Attach CV]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>LinkedIn (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Behance (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Github (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate profile]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Preview profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>As a Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Company details Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Company Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Contact Information Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Avatar Upload</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Wallet Adress to Receive NFT input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>First Name input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Last Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>LinkedIn (optional) input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates form</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Top 100 Web3 Companies Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Companies Cards</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Main Page (for engineers)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Mobile app section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Get it on the App Store]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Get it on Google Play]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidates Filter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Technologies Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Range</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English Level Selector</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Show Map Toggle</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save filters &amp; Subscribe]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Clear filters]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Role Selector</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs List</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Show experience toggle</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Start Chat]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Title section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Send message]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Candidates details section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Candidates Contact Information section</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chats Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T297</id>
+				<title>[All] filter displays only active chats.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C234</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:26Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T304</id>
+				<title>Unarchiving a chat returns it to the All list.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C241</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:07Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T298</id>
+				<title>[Archive] filter displays only archived chats.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C235</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:23Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T303</id>
+				<title>On archived chats, the three-dot menu displays [Unarchive] and [Delete].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C240</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:09Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Chats list</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T293</id>
+				<title>Chats page displays a list of all active chats with candidate info.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C230</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:39Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T294</id>
+				<title>Candidates who haven’t shared their contacts show “Contacts hidden.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C231</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:35Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T295</id>
+				<title>Candidates who shared their contacts display First Name + Last Name.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C232</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:32Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T296</id>
+				<title>Each chat card displays role and timestamp.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C233</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:29Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																				<test>
+				<id>T341</id>
+				<title>The user can mark chats as Favourite.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C278</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T18:09:19Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>Chat action icon</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T299</id>
+				<title>The three-dot menu on an active chat displays options to [Archive] and [Delete] chat.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C236</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:19Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>[Archive]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T301</id>
+				<title>Archiving a chat moves it from &apos;All&apos; to &apos;Archive&apos;.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C238</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:16Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Delete]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T302</id>
+				<title>Deleting a chat removes it permanently from all lists.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C239</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:13Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T300</id>
+				<title>The delete confirmation modal appears when clicking [Delete] on an active chat.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C237</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:49:35Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat body</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T306</id>
+				<title>The expanded view displays message history with timestamps.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C243</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:01Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T307</id>
+				<title>Hovering over the user&apos;s own message shows the edit icon (pen).</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C244</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:58Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T308</id>
+				<title>Clicking the edit icon allows editing the message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C245</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:55Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T309</id>
+				<title>Edited messages save correctly.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C246</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:52Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T312</id>
+				<title>Sending a message adds it to the chat thread instantly.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C249</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T305</id>
+				<title>Clicking on a chat opens the expanded chat view on the right.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C242</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:51:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T321</id>
+				<title>Message sending, editing, and status changes behave correctly in both active and archived chats.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C258</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:15Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>Input filed</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T310</id>
+				<title>The message input field allows typing new messages.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C247</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:49Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Send] icon</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T311</id>
+				<title>Clicking the send icon (arrow) sends a new message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C248</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:46Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Status options</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T313</id>
+				<title>The chat header displays Status and the three-dot menu.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C250</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:40Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T314</id>
+				<title>Hovering over the header menu displays [Hire candidate] and [Reject candidate].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C251</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:38Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>Hire candidate</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T315</id>
+				<title>Clicking [Hire candidate] opens the validation modal with the message: “Confirm that this candidate passed the interview and accepted the offer.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C252</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T316</id>
+				<title>Confirming hire updates chat status to: “Recruiter said we&apos;re a match.” (with timestamp).</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C253</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:31Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T317</id>
+				<title>After hiring a candidate, status cannot be undone or changed.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C254</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:28Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Reject candidate</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T318</id>
+				<title>Clicking [Reject candidate] opens the validation modal with the message: “Confirm that this candidate was rejected during the hiring process.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C255</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:25Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T319</id>
+				<title>Confirming rejection updates chat status to: “Recruiter said we&apos;re not perfect for each other.” (with timestamp).</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C256</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:22Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T320</id>
+				<title>Once a candidate is rejected, the status cannot be undone or changed.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C257</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T15:50:19Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T15:49:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Preview Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Edit Profile]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Deactivate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Hiring Managment</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Account Settings</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Social Profiles</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Change Password</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[Sign Out]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Post a job]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Add job manually]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Import Jobs from ATS]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chats Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat body</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Interested]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Not Interested]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Share my contacts and CV]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chats List</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+</run>

@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R33</id>
+	<name>Logged In User (Recruiter) -  Chat Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-07T14:53:34Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>86</percent>
+			<count>12</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>0</percent>
+			<count>0</count>
+		</retest>
+											<failed>
+			<percent>14</percent>
+			<count>2</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Forgot password link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign In with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create an Account]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (As a Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Chats</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Chat card</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Search Icon</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T425</id>
+				<title>When the user opens a chat, the header displays the Role and the timestamp of the last message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C364</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:54:48Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T426</id>
+				<title>When the contact was shared, the header displays the first name, last name, and avatar of the other user.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C365</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:54:56Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T427</id>
+				<title>When the user taps the chat header, the Profile Preview page opens.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C366</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:54:58Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Message Thread</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T428</id>
+				<title>When the chat contains messages, the page displays all message threads in chronological order.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C367</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:02Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T429</id>
+				<title>Each message includes timestamps - the correct date and time are displayed next to each message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C368</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:06Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T430</id>
+				<title>When the system includes a status update message (e.g., “Recruiter said we’re not perfect for each other”), the status is displayed in the centre of the thread.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C369</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:09Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T431</id>
+				<title>When the user scrolls, older messages load correctly without layout issues.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C370</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:12Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Type field</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T432</id>
+				<title>When the user types a message in the input field, the text appears correctly.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C371</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:16Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T433</id>
+				<title>When the user taps the send arrow icon, the typed message is delivered and appears in the chat thread.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C372</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:19Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T434</id>
+				<title>When the message is sent, the timestamp is attached to the message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C373</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:21Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T435</id>
+				<title>When the user sends multiple messages, each message is displayed in the correct sequence.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C374</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:24Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T436</id>
+				<title>When message data cannot be loaded due to network issues, the chat thread does not load and the system displays the default loading state.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C375</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:27Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T437</id>
+				<title>When the user attempts to send an empty message, tapping the send arrow icon does not send anything.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C376</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:55:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T438</id>
+				<title>When the user tries to send a message while offline, the message is not delivered, it goes in a pending state and &apos;Network error&apos; message is displayed.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C377</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Failed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T14:54:32Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Failed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T14:53:34Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+	<section>
+		<name>Preview Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Body</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate + Recruiter Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Profile</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Contacts</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Preferences</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign out]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (as a Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Sign Up finish)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired position</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Experience</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Specialization</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core technical skills</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Monthly Salary</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Work experience</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English level</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Remote/Office</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role</name>
+		<description></description>
+									</section>
+	<section>
+		<name>My Company</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Mobile / Device Behavior</name>
+		<description></description>
+									</section>
+</sections>
+</run>

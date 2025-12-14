@@ -1,0 +1,1650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R26</id>
+	<name>Logged In User (Candidate) - Chats Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-06T20:12:43Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>94</percent>
+			<count>15</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>6</percent>
+			<count>1</count>
+		</retest>
+											<failed>
+			<percent>0</percent>
+			<count>0</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Home Page (For Companies)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Hero Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire engineers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>About – CEO Statement</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Our Benefits Section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Statistics Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire top Engineers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Showcases section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Why Users Trust Us</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Hire now]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Footer</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Page Links and Copyright</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Social Media</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Vacancies links</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Top 100 web3 companies&apos; section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Companies Links</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[View top 100]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Home Page (For Engineers)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Hero Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Registration Block</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Social Login Section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Get offers]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>How It Works</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Offers Section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Join Us Block</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Cards with Job Offers</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Join us&apos; section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Discover]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Testimonials</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Testimonial Cards</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Navigation</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Top 100 web3 companies&apos; section</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Filters Block (hidden)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Free Sign Up]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Job Post Block</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Post a job]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Add job manually link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Import jobs from ATS link</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>[Top companies]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Filters</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Jobs List</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Description</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[View more]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Job details&apos; accordion</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Newsletter Signup</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Role Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Your Experience Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Range</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Receive jobs]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign in]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>&apos;Forgot Password&apos; Link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign In with Socials</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Don’t have an account? Sign Up&apos; link</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create account]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up with Socials</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Already have an account? Sign in&apos; link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>&apos;Choose Your Role&apos; page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>As a Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Role Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Position Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Desired Roles Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core Technical Skills Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Expectations Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Salary Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Desired Salary Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Experience Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English Level Select</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Your Location Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Employment Options Checks</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired Office Locations Input</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Experience Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Upload from LinkedIn]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Add manually]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Role Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Company Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Start Date (Month, Year)</name>
+		<description></description>
+									</section>
+	<section>
+		<name>End Date Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Achievements Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Cancel]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Experience Summary View</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Reload]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Add]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Job Card List</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Fetch]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Bio Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Achievements / Key Results Input</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Example Accordion</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Expectations from Work (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Contact Information Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Avatar Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Avatar Upload</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Wallet Address to receive free NFT Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>First Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Last Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Attach CV]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>LinkedIn (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Behance (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Github (Optional) Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate profile]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Preview profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>As a Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Company details Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Company Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Contact Information Form</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Avatar Upload</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Wallet Adress to Receive NFT input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>First Name input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Last Name Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>LinkedIn (optional) input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates form</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Top 100 Web3 Companies Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Companies Cards</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Main Page (for engineers)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Mobile app section</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Get it on the App Store]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Get it on Google Play]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidates Filter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Technologies Input</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Salary Range</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English Level Selector</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location Toggle Switch</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Show Map Toggle</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save filters &amp; Subscribe]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Clear filters]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Role Selector</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs List</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Show experience toggle</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Start Chat]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Title section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Send message]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Candidates details section</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Candidates Contact Information section</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chats Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Chats list</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat action icon</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Archive]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Delete]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat body</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Input filed</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Send] icon</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Status options</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Hire candidate</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Reject candidate</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Preview Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Edit Profile]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Deactivate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Hiring Managment</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Account Settings</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Social Profiles</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Change Password</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[Sign Out]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Post a job]</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[Add job manually]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Import Jobs from ATS]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chats Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat body</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T368</id>
+				<title>In the chat, there are: [Interested], [Not interested], [Share my contacts] present.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C307</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:13Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T376</id>
+				<title>Hovering over the chat header status [Contacts are hidden] shows two options: [Accept job offer], [Reject job offer].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C315</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:51Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T377</id>
+				<title>Clicking [Accept job offer] opens a modal: “Confirm you&apos;ve successfully passed the interview, received a job offer, and accepted it from this company.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C316</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:47Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T378</id>
+				<title>Clicking [Confirm] in the Accept Job Offer modal updates the chat header status to “Candidate said we&apos;re a match.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C317</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:44Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T379</id>
+				<title>Clicking [Reject job offer] updates the chat header status to “Candidate rejected an offer.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C318</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:39Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+								<sections>
+	<section>
+		<name>[Interested]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T369</id>
+				<title>Clicking [Interested] populates the chat input with the template message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C308</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:10Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Not Interested]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T370</id>
+				<title>Clicking [Not Interested] populates the chat input with the template message.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C309</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:07Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>[Share my contacts and CV]</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T371</id>
+				<title>Clicking [Share my contacts] opens the modal: “Confirm that you want to share contacts and CV specified in your profile with this hiring manager.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C310</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:04Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T372</id>
+				<title>Clicking [Confirm] in the Share Contacts modal shares the candidate’s profile contacts and CV with the hiring manager.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C311</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:02Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T373</id>
+				<title>After sharing contacts, a message appears in the chat containing the candidate’s first name, last name, and email.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Critical</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C312</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:59Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T374</id>
+				<title>After sharing contacts, the chat displays the status “Profile contacts have been shared.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C313</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:56Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T375</id>
+				<title>Chat header displays the status [Contacts are open] after sharing contacts.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C314</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:53Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																				<test>
+				<id>T385</id>
+				<title>When Recruiter asks for sharing Contact information the user can decline it by clicking [Decline].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C321</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:29:50Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																				<test>
+				<id>T386</id>
+				<title>When Recruiter asks for sharing Contact information the user can accept it by clicking [Share my contact information].</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C322</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:29:53Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+	<section>
+		<name>Chats List</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T366</id>
+				<title>User is able to archive the chat by clicking on the [Archive] in three dots dropdown menu.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C305</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:21:16Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T367</id>
+				<title>The user is able to mark chats as Favourite.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>Medium</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C306</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Skipped</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-06T20:20:22Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Skipped</status>
+												<assignedto></assignedto>
+												<comment>&lt;p&gt;The same issue as in T341.&lt;/p&gt;</comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-06T20:12:43Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+	<section>
+		<name>Candidates Page</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Jobs Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>[1 click apply]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+</run>

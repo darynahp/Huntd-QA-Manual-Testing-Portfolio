@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<run>
+	<id>R37</id>
+	<name>Logged In User (Recruiter) - Profile Preview Page</name>
+	<description></description>
+	<config></config>
+	<createdon>2025-12-07T19:06:30Z</createdon>
+		<completed>false</completed>
+		<milestone></milestone>
+	
+	<stats>
+										<passed>
+			<percent>100</percent>
+			<count>5</count>
+		</passed>
+											<blocked>
+			<percent>0</percent>
+			<count>0</count>
+		</blocked>
+											<untested>
+			<percent>0</percent>
+			<count>0</count>
+		</untested>
+											<retest>
+			<percent>0</percent>
+			<count>0</count>
+		</retest>
+											<failed>
+			<percent>0</percent>
+			<count>0</count>
+		</failed>
+																		<automation_passed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_passed>
+											<automation_failed>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_failed>
+											<automation_error>
+			<percent>0</percent>
+			<count>0</count>
+		</automation_error>
+																								</stats>	<sections>
+	<section>
+		<name>Logged Out User</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Sign In Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign In]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Forgot password link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up link</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign In with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Sign Up Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Email field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Repeat Password field</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Create an Account]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Sign Up with socials</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (As a Recruiter)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Chats</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>All tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Archive tab</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Chat card</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Search Icon</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Message Thread</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Type field</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Preview Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Header</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T472</id>
+				<title>When the user has not shared contacts, the header displays “unknown_name” and the status “Active.”</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C406</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:08:03Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:06:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T473</id>
+				<title>When the user has shared contacts, the header displays the user’s first name, last name, avatar, status “Active,” and email.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C407</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:08:05Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:06:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+	<section>
+		<name>Body</name>
+		<description></description>
+						<tests>
+						            																																																			<test>
+				<id>T474</id>
+				<title>The page contains Desired position, Technologies, Desired base salary, Job experience, City, Achievements, Expectations from / Key results sections.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C408</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:08:08Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:06:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T475</id>
+				<title>When a detail field (e.g., desired position, salary, achievements) is not provided by the user, that field is empty or displays a default placeholder without breaking layout.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C409</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:08:10Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:06:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+									            																																																			<test>
+				<id>T476</id>
+				<title>When profile data fails to load due to network issues, the system displays an appropriate loading or error state instead of blank or corrupted content.</title>
+												<template>Test Case (Text)</template>
+																<type>Other</type>
+																<priority>High</priority>
+																<estimate></estimate>
+																								<references></references>
+								
+								
+												<custom>
+															<automation_type><id>0</id><value> None</value></automation_type>
+															<is_automated>false</is_automated>
+									</custom>
+												<caseid>C410</caseid>
+																			<casestatus></casestatus>
+																<caseassignedto></caseassignedto>
+										
+																	<status>Passed</status>
+								<assignedto></assignedto>
+												<inprogress></inprogress>
+																																																																																						<changes>
+															<change>
+						<createdon>2025-12-07T19:08:13Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Passed</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+															<change>
+						<createdon>2025-12-07T19:06:30Z</createdon>
+																		<createdby>Daryna Hopanchuk</createdby>
+												<status>Untested</status>
+												<assignedto></assignedto>
+												<comment></comment>
+																		<version></version>
+																														<elapsed></elapsed>
+																														<defects></defects>
+																													</change>
+									</changes>
+			</test>
+								</tests>
+							</section>
+</sections>
+			</section>
+	<section>
+		<name>Profile Page</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate + Recruiter Profile</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Profile</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Contacts</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Preferences</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Sign out]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (as a Candidate)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Chat Page</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Logged In User (Sign Up finish)</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Candidate</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Desired position</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>Experience</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Specialization</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Core technical skills</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Monthly Salary</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Work experience</name>
+		<description></description>
+									</section>
+	<section>
+		<name>English level</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Location</name>
+		<description></description>
+									</section>
+	<section>
+		<name>Remote/Office</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+	<section>
+		<name>Recruiter</name>
+		<description></description>
+										<sections>
+	<section>
+		<name>My Role</name>
+		<description></description>
+									</section>
+	<section>
+		<name>My Company</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Save and Continue]</name>
+		<description></description>
+									</section>
+	<section>
+		<name>[Activate Profile]</name>
+		<description></description>
+									</section>
+</sections>
+			</section>
+</sections>
+			</section>
+	<section>
+		<name>Mobile / Device Behavior</name>
+		<description></description>
+									</section>
+</sections>
+</run>
